@@ -7,6 +7,16 @@ follow [Semantic Versioning](https://semver.org/spec/v2.0.0.html) once it reache
 
 ## [Unreleased]
 
+### Added — design note on how the fair rate is worked out (#916)
+
+- `docs/receipts-fair-rate.md`: the promised, delivered and fair amounts, the all-in cost in
+  World Bank terms, a worked example and the caveats. Nothing is built yet.
+
+### Added — receipts guide for businesses and wallets (#960)
+
+- `docs/receipts-integration.md`: configuration, endpoints, CLI commands and the meaning of each
+  provenance, marking what exists today and which open issue adds the rest.
+
 ### Added — threat model for signed receipts (#956)
 
 - `docs/threat-model.md` section 3.6 covers forgery, key compromise, replay, griefing and oracle manipulation for receipts, each marked mitigated, open or accepted.
